@@ -4,6 +4,8 @@ android {
     compileSdkVersion 34
     buildToolsVersion "34.0.0"
 
+    namespace "com.bluetooth.test"
+
     defaultConfig {
         applicationId "com.bluetooth.test"
         minSdkVersion 21
