@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#1A1A2E">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🔵 Bluetooth Tester"
+        android:textSize="22sp"
+        android:textColor="#E0E0FF"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:paddingBottom="12dp"/>
+
+    <!-- Status Bar -->
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="● Disconnected"
+        android:textColor="#FF6B6B"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:paddingBottom="8dp"/>
+
+    <!-- Device Spinner Label -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Select Paired Device:"
+        android:textColor="#A0A0CC"
+        android:textSize="13sp"
+        android:paddingBottom="4dp"/>
+
+    <!-- Device Spinner -->
+    <Spinner
+        android:id="@+id/spinnerDevices"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/spinner_bg"
+        android:paddingLeft="12dp"
+        android:paddingRight="12dp"/>
+
+    <!-- Connect / Disconnect Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp">
+
+        <Button
+            android:id="@+id/btnConnect"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="Connect"
+            android:backgroundTint="#4CAF50"
+            android:textColor="#FFFFFF"
+            android:layout_marginEnd="6dp"
+            android:textAllCaps="false"/>
+
+        <Button
+            android:id="@+id/btnDisconnect"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="Disconnect"
+            android:backgroundTint="#F44336"
+            android:textColor="#FFFFFF"
+            android:layout_marginStart="6dp"
+            android:textAllCaps="false"
+            android:enabled="false"/>
+    </LinearLayout>
+
+    <!-- Divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#33FFFFFF"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- Received Data Label -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📥 Received Data:"
+        android:textColor="#A0A0CC"
+        android:textSize="13sp"
+        android:paddingBottom="4dp"/>
+
+    <!-- Received Data Box -->
+    <ScrollView
+        android:id="@+id/scrollReceived"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#0D0D1F"
+        android:padding="10dp">
+
+        <TextView
+            android:id="@+id/tvReceived"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="(waiting for data...)"
+            android:textColor="#80FF80"
+            android:textSize="14sp"
+            android:fontFamily="monospace"/>
+    </ScrollView>
+
+    <!-- Clear Button -->
+    <Button
+        android:id="@+id/btnClear"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:text="Clear Log"
+        android:backgroundTint="#37474F"
+        android:textColor="#AAAAAA"
+        android:textSize="12sp"
+        android:textAllCaps="false"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#33FFFFFF"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- Send Section Label -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📤 Send Data:"
+        android:textColor="#A0A0CC"
+        android:textSize="13sp"
+        android:paddingBottom="6dp"/>
+
+    <!-- YES Button -->
+    <Button
+        android:id="@+id/btnSendYes"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="✔  Send  YES"
+        android:backgroundTint="#1976D2"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textAllCaps="false"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Custom Text Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/etCustomMsg"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:hint="Type custom message..."
+            android:textColor="#FFFFFF"
+            android:textColorHint="#666688"
+            android:background="#0D0D1F"
+            android:padding="10dp"
+            android:inputType="text"
+            android:imeOptions="actionSend"
+            android:layout_marginEnd="8dp"/>
+
+        <Button
+            android:id="@+id/btnSendCustom"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="Send"
+            android:backgroundTint="#7B1FA2"
+            android:textColor="#FFFFFF"
+            android:textAllCaps="false"/>
+    </LinearLayout>
+
+</LinearLayout>
